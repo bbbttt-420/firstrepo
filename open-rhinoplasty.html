@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Open Rhinoplasty at JB Plastic Surgery. Comprehensive, elegant reshaping by Dr. Anan.">
+    <title>Open Rhinoplasty | JB Plastic Surgery</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-hero {
+            padding: 12rem 2rem 6rem;
+            background-color: var(--bg-color);
+            text-align: center;
+        }
+        .page-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .content-section {
+            padding: 4rem 2rem 8rem;
+            background-color: var(--surface);
+        }
+        .content-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+        .image-text-split {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 6rem;
+        }
+        .section-img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            display: block;
+        }
+        .content-container h2 {
+            margin-bottom: 1rem;
+            font-size: 2.2rem;
+            color: var(--primary);
+        }
+        .content-container p {
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+        }
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 2rem;
+        }
+        .feature-list li {
+            margin-bottom: 1rem;
+            position: relative;
+            padding-left: 2rem;
+            font-weight: 400;
+        }
+        .feature-list li::before {
+            content: '✦';
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+            top: -2px;
+        }
+        @media (max-width: 768px) {
+            .image-text-split {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+                text-align: center;
+            }
+            .image-text-split > div[style*="direction: rtl"] {
+                direction: ltr !important;
+            }
+            .feature-list li {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                JB<span class="logo-accent">Plastic Surgery</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">The Surgeon</a></li>
+                <li><a href="index.html#services">Techniques</a></li>
+                <li><a href="index.html#contact">Consultation</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1 class="hero-title">Open <span>Rhinoplasty</span></h1>
+            <p class="section-subtitle">The gold standard for comprehensive nasal reshaping, correcting asymmetry, and advanced tip refinement.</p>
+        </section>
+
+        <section class="content-section">
+            <div class="content-container">
+                
+                <!-- Section 1 -->
+                <div class="image-text-split">
+                    <div>
+                        <h2>What is Open Rhinoplasty?</h2>
+                        <p>Open rhinoplasty is the preferred surgical technique for patients seeking deeply precise and significant structural changes.</p>
+                        <p>Unlike internal closed approaches, it involves a tiny incision across the columella. This allows Dr. Anan to directly visualize the entire underlying cartilage framework, ensuring mathematical precision in sculpting.</p>
+                    </div>
+                    <div>
+                        <img src="clinic_room.png" alt="Luxurious Consultation Room" class="section-img">
+                    </div>
+                </div>
+
+                <!-- Section 2 -->
+                <div class="image-text-split" style="direction: rtl;">
+                    <div style="direction: ltr;">
+                        <h2>Why Choose This Approach?</h2>
+                        <p>Total visibility translates to absolute control. We highly recommend this approach for:</p>
+                        <ul class="feature-list">
+                            <li>Correcting severe structural deviation or asymmetry.</li>
+                            <li>Complex tip refinement (bulbous, boxy, or drooping shapes).</li>
+                            <li>Delicate revision surgeries from previous sub-optimal work.</li>
+                            <li>Integration of extensive cartilage grafts for bridge building.</li>
+                        </ul>
+                    </div>
+                    <div style="direction: ltr;">
+                        <img src="patient_profile.png" alt="Patient Profile Harmony" class="section-img">
+                    </div>
+                </div>
+
+                <!-- Section 3 -->
+                <div style="text-align: center; max-width: 800px; margin: 0 auto; margin-top: 2rem;">
+                    <h2>The Recovery Journey</h2>
+                    <p>The tiny incision heals into an almost completely invisible line beneath the nose.</p>
+                    <p>While open procedures involve slightly prolonged swelling compared to closed techniques, the unparalleled structural integrity gained is permanent and beautifully natural. Most patients return to light activities in 7–10 days.</p>
+                    
+                    <div style="margin-top: 3rem;">
+                        <a href="index.html#contact" class="btn-primary">Schedule Your Consultation</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>JB Plastic Surgery</h3>
+                <p>Elevating your natural beauty with premium Thai surgical precision.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>WhatsApp: +66 81 234 5678</p>
+                <p>Line ID: @JBPlasticSurgery</p>
+                <p>Email: care@jbplasticsurgery.th</p>
+            </div>
+            <div class="footer-col">
+                <h3>Clinic Location</h3>
+                <p>Sukhumvit Soi Thong Lo</p>
+                <p>Watthana, Bangkok 10110</p>
+                <p>Thailand</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 JB Plastic Surgery Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
